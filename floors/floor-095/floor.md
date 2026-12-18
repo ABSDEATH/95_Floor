@@ -1,6 +1,6 @@
 ---
 floor: 95
-name_zh: "第 95 層：星海皓月之下－鏡面鋼反射試煉神殿"
+name_zh: "第 95 層：星海皓月之下"
 name_en: "Floor 95: Mirror-Steel Reflection Trial Temple Beneath the Starry Sea and Bright Moon"
 status: "draft" # open | claimed | draft | review | complete
 floor_keeper: "@ABSDEATH"
